@@ -1,0 +1,1043 @@
+{
+  "header": "BEACON COMPUTING INITIATIVE",
+  "lead_developer": "Chance Joaquin Boone",
+  "developer_initials": "CJB",
+  "timezone": "America/Los_Angeles",
+  "schema": "bci.source-document-manifest.v1",
+  "project_number": "P0006",
+  "document_number": "D000005",
+  "revision": 1,
+  "date": "2026-12-06",
+  "developer_seal": "CJB-DEV-2026-12-06-P0006-D000005-R0001",
+  "repository": "BeaconComputingInitiative/BCILock",
+  "snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+  "scope": "Existing Markdown, text, reStructuredText, AsciiDoc, PDF, Word and OpenDocument source documents. BCI numbering/control files are excluded.",
+  "preservation_policy": "Hash original bytes; do not edit source content, headers, timestamps or developer logs. Store new IDs and verification evidence here. Audit issue time is distinct from historical source timestamps.",
+  "developer_logs": [
+    {
+      "path": "docs/DEVELOPERS_LOG.md",
+      "kind": "developer_log",
+      "sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10"
+    }
+  ],
+  "coverage": {
+    "documents_hashed": 15,
+    "unresolved_original_creation_dates": 15,
+    "alignment_counts": {
+      "LATEST_COMMIT_DATE_MATCH": 14,
+      "DEVELOPER_OR_HISTORY_LOG_SOURCE": 1
+    }
+  },
+  "documents": [
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "project_number": "P0006",
+      "document_number": "D000007",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000007-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "293a1d564740e4db9325250800ebadaad27e9479e07755a276a6c0dae9d11acd",
+      "bytes": 812,
+      "github_blob_sha": "b4f85656dc2b38872724a681bc201a669bd55877",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+          "author_date": "2026-10-28T20:13:29Z",
+          "committer_date": "2026-10-28T20:13:29Z",
+          "subject": "chore: organize BCILock repository and add static validation"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+          "author_date": "2026-10-28T20:13:29Z",
+          "committer_date": "2026-10-28T20:13:29Z",
+          "subject": "chore: organize BCILock repository and add static validation"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 18,
+            "excerpt": "| 2 | 2026-10-28 20:13:29 UTC | [`05ea8396a30`](https://github.com/BeaconComputingInitiative/BCILock/commit/05ea8396a30870829e7cf9f676b06f412fa8c811) | chore: organize BCILock repository and add static validation | [success](https://github.com/BeaconComputingInitiative/BCILock/actions/runs/40762269682) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+            "log_timestamp": "2026-10-28T20:13:29Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "README.md",
+      "project_number": "P0006",
+      "document_number": "D000008",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000008-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "5c41c6ca9b3018aaa4d57a485bab740fcb6063ddd0fec25a19e331c5a13a61a4",
+      "bytes": 22693,
+      "github_blob_sha": "4e613d62b2c55d27e218b49f71d0a5550fe525af",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "c558b25b09cd0779062b4478d2dec5a7abf55f86",
+          "author_date": "2026-10-28T20:25:49Z",
+          "committer_date": "2026-10-28T20:25:49Z",
+          "subject": "docs: publish official BCILock icon in GitHub README"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+          "author_date": "2026-10-28T20:07:03Z",
+          "committer_date": "2026-10-28T20:07:03Z",
+          "subject": "Initial BCILock repository \u2014 Linux and Android integration"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 11,
+            "excerpt": "**Audited baseline head:** `c558b25b09cd0779062b4478d2dec5a7abf55f86`. Four published commits, no GitHub release object. [Most recent baseline CI successful](https://github.com/BeaconComputingInitiative/BCILock/actions/runs/40763210738) for the documentation-only repository head. Android source v1.6.2 is staging, not a certified production release.",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 17,
+            "excerpt": "| 1 | 2026-10-28 20:07:03 UTC | [`1764dccd0b7`](https://github.com/BeaconComputingInitiative/BCILock/commit/1764dccd0b7b80b7c2f8418c04bf4ca28a02963d) | Initial BCILock repository \u2014 Linux and Android integration | no workflow evidence |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 18,
+            "excerpt": "| 2 | 2026-10-28 20:13:29 UTC | [`05ea8396a30`](https://github.com/BeaconComputingInitiative/BCILock/commit/05ea8396a30870829e7cf9f676b06f412fa8c811) | chore: organize BCILock repository and add static validation | [success](https://github.com/BeaconComputingInitiative/BCILock/actions/runs/40762269682) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 19,
+            "excerpt": "| 3 | 2026-10-28 20:22:44 UTC | [`2cda8e5b901`](https://github.com/BeaconComputingInitiative/BCILock/commit/2cda8e5b9014a97ce1775a0978cdfc9455df1ef2) | docs: BCILock enterprise Linux gatekeeper overview | [success](https://github.com/BeaconComputingInitiative/BCILock/actions/runs/40763040638) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 20,
+            "excerpt": "| 4 | 2026-10-28 20:25:49 UTC | [`c558b25b09c`](https://github.com/BeaconComputingInitiative/BCILock/commit/c558b25b09cd0779062b4478d2dec5a7abf55f86) | docs: publish official BCILock icon in GitHub README | [success](https://github.com/BeaconComputingInitiative/BCILock/actions/runs/40763210738) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+            "log_timestamp": "2026-10-28T20:07:03Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+            "log_timestamp": "2026-10-28T20:13:29Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "2cda8e5b9014a97ce1775a0978cdfc9455df1ef2",
+            "log_timestamp": "2026-10-28T20:22:44Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "c558b25b09cd0779062b4478d2dec5a7abf55f86",
+            "log_timestamp": "2026-10-28T20:25:49Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "bcilock-bridge-v040/README.md",
+      "project_number": "P0006",
+      "document_number": "D000009",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000009-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "6f86f81a7c6c105c7f39a54c4b9c90861c45a98009ef0f5868381dbfd83e7652",
+      "bytes": 3058,
+      "github_blob_sha": "5747e01a1003491624aef20665bd1e81ff897b2c",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+          "author_date": "2026-10-28T20:07:03Z",
+          "committer_date": "2026-10-28T20:07:03Z",
+          "subject": "Initial BCILock repository \u2014 Linux and Android integration"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+          "author_date": "2026-10-28T20:07:03Z",
+          "committer_date": "2026-10-28T20:07:03Z",
+          "subject": "Initial BCILock repository \u2014 Linux and Android integration"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 17,
+            "excerpt": "| 1 | 2026-10-28 20:07:03 UTC | [`1764dccd0b7`](https://github.com/BeaconComputingInitiative/BCILock/commit/1764dccd0b7b80b7c2f8418c04bf4ca28a02963d) | Initial BCILock repository \u2014 Linux and Android integration | no workflow evidence |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+            "log_timestamp": "2026-10-28T20:07:03Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "bcilock-metallic-v030/README.md",
+      "project_number": "P0006",
+      "document_number": "D000010",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000010-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "e0a5f8ddf038dbeb505a7cfde82ec00bbceb66e98a465e2629db516d1a6076e6",
+      "bytes": 1907,
+      "github_blob_sha": "5fc2889392336bd1058a0b8cb12000fa4881d71f",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+          "author_date": "2026-10-28T20:07:03Z",
+          "committer_date": "2026-10-28T20:07:03Z",
+          "subject": "Initial BCILock repository \u2014 Linux and Android integration"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+          "author_date": "2026-10-28T20:07:03Z",
+          "committer_date": "2026-10-28T20:07:03Z",
+          "subject": "Initial BCILock repository \u2014 Linux and Android integration"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 17,
+            "excerpt": "| 1 | 2026-10-28 20:07:03 UTC | [`1764dccd0b7`](https://github.com/BeaconComputingInitiative/BCILock/commit/1764dccd0b7b80b7c2f8418c04bf4ca28a02963d) | Initial BCILock repository \u2014 Linux and Android integration | no workflow evidence |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+            "log_timestamp": "2026-10-28T20:07:03Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "bcilock-unified-v041/README.md",
+      "project_number": "P0006",
+      "document_number": "D000011",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000011-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "e7befac55f4acb782d1aee9d9c18bec49c3ecdf416d086c4cd34bf1fceaa8ff1",
+      "bytes": 1782,
+      "github_blob_sha": "c891c30aa3e5edc97b7b1da79fd527c05190302c",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+          "author_date": "2026-10-28T20:07:03Z",
+          "committer_date": "2026-10-28T20:07:03Z",
+          "subject": "Initial BCILock repository \u2014 Linux and Android integration"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+          "author_date": "2026-10-28T20:07:03Z",
+          "committer_date": "2026-10-28T20:07:03Z",
+          "subject": "Initial BCILock repository \u2014 Linux and Android integration"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 17,
+            "excerpt": "| 1 | 2026-10-28 20:07:03 UTC | [`1764dccd0b7`](https://github.com/BeaconComputingInitiative/BCILock/commit/1764dccd0b7b80b7c2f8418c04bf4ca28a02963d) | Initial BCILock repository \u2014 Linux and Android integration | no workflow evidence |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+            "log_timestamp": "2026-10-28T20:07:03Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "data-guard-audit.txt",
+      "project_number": "P0006",
+      "document_number": "D000012",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000012-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "d276d9973f07fc272f46cd7eecc12ce202295d9d21baf07b702a4694193fff31",
+      "bytes": 7674,
+      "github_blob_sha": "bd3054549bbe69f45b3d4f845402d9196e81201d",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 4,
+          "text": "Date: 2026-10-26T09:37:21-07:00"
+        },
+        {
+          "line": 49,
+          "text": "\tVersion: 0x0b (11)"
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+          "author_date": "2026-10-28T20:07:03Z",
+          "committer_date": "2026-10-28T20:07:03Z",
+          "subject": "Initial BCILock repository \u2014 Linux and Android integration"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+          "author_date": "2026-10-28T20:07:03Z",
+          "committer_date": "2026-10-28T20:07:03Z",
+          "subject": "Initial BCILock repository \u2014 Linux and Android integration"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 17,
+            "excerpt": "| 1 | 2026-10-28 20:07:03 UTC | [`1764dccd0b7`](https://github.com/BeaconComputingInitiative/BCILock/commit/1764dccd0b7b80b7c2f8418c04bf4ca28a02963d) | Initial BCILock repository \u2014 Linux and Android integration | no workflow evidence |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+            "log_timestamp": "2026-10-28T20:07:03Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "project_number": "P0006",
+      "document_number": "D000013",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000013-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "f1f57fd695ad4589f097e23939756dea2ce1082732258490b0941974bc0cdfbf",
+      "bytes": 2440,
+      "github_blob_sha": "a8a9553d8e3aa8d7aa5d33178870c856c4d1ee63",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+          "author_date": "2026-10-28T20:13:29Z",
+          "committer_date": "2026-10-28T20:13:29Z",
+          "subject": "chore: organize BCILock repository and add static validation"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+          "author_date": "2026-10-28T20:13:29Z",
+          "committer_date": "2026-10-28T20:13:29Z",
+          "subject": "chore: organize BCILock repository and add static validation"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 18,
+            "excerpt": "| 2 | 2026-10-28 20:13:29 UTC | [`05ea8396a30`](https://github.com/BeaconComputingInitiative/BCILock/commit/05ea8396a30870829e7cf9f676b06f412fa8c811) | chore: organize BCILock repository and add static validation | [success](https://github.com/BeaconComputingInitiative/BCILock/actions/runs/40762269682) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+            "log_timestamp": "2026-10-28T20:13:29Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/COMPONENTS.md",
+      "project_number": "P0006",
+      "document_number": "D000014",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000014-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "55a37a4019e23237018306349671cbbb628075b6450d7dc9b5c042da19da4500",
+      "bytes": 2464,
+      "github_blob_sha": "bdee06b17f9ebaa8d888f5faa354d0170d2669f8",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+          "author_date": "2026-10-28T20:13:29Z",
+          "committer_date": "2026-10-28T20:13:29Z",
+          "subject": "chore: organize BCILock repository and add static validation"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+          "author_date": "2026-10-28T20:13:29Z",
+          "committer_date": "2026-10-28T20:13:29Z",
+          "subject": "chore: organize BCILock repository and add static validation"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 18,
+            "excerpt": "| 2 | 2026-10-28 20:13:29 UTC | [`05ea8396a30`](https://github.com/BeaconComputingInitiative/BCILock/commit/05ea8396a30870829e7cf9f676b06f412fa8c811) | chore: organize BCILock repository and add static validation | [success](https://github.com/BeaconComputingInitiative/BCILock/actions/runs/40762269682) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+            "log_timestamp": "2026-10-28T20:13:29Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/DEVELOPERS_LOG.md",
+      "project_number": "P0006",
+      "document_number": "D000015",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000015-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+      "bytes": 9691,
+      "github_blob_sha": "9ec8069cf77f9fe41db8d04be67d8d307e6e9884",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+          "author_date": "2026-10-31T22:00:45Z",
+          "committer_date": "2026-10-31T22:00:45Z",
+          "subject": "docs(history): reconcile BCILock commit history with prior authorization and security chats"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+          "author_date": "2026-10-31T22:00:45Z",
+          "committer_date": "2026-10-31T22:00:45Z",
+          "subject": "docs(history): reconcile BCILock commit history with prior authorization and security chats"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "DEVELOPER_OR_HISTORY_LOG_SOURCE",
+        "references": [],
+        "note": "This log is preserved and hashed as source evidence; its entries are checked against available Git history where referenced by other documents."
+      }
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "project_number": "P0006",
+      "document_number": "D000016",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000016-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "4fa9c3ebfb7f0cd503cfcc3c34e5988e9fd22f0617e381fdc48c716c01d9b828",
+      "bytes": 1737,
+      "github_blob_sha": "ef3b129281a31677e1c992d37044adcc902cfeec",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+          "author_date": "2026-10-28T20:13:29Z",
+          "committer_date": "2026-10-28T20:13:29Z",
+          "subject": "chore: organize BCILock repository and add static validation"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+          "author_date": "2026-10-28T20:13:29Z",
+          "committer_date": "2026-10-28T20:13:29Z",
+          "subject": "chore: organize BCILock repository and add static validation"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 18,
+            "excerpt": "| 2 | 2026-10-28 20:13:29 UTC | [`05ea8396a30`](https://github.com/BeaconComputingInitiative/BCILock/commit/05ea8396a30870829e7cf9f676b06f412fa8c811) | chore: organize BCILock repository and add static validation | [success](https://github.com/BeaconComputingInitiative/BCILock/actions/runs/40762269682) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+            "log_timestamp": "2026-10-28T20:13:29Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/SECURITY.md",
+      "project_number": "P0006",
+      "document_number": "D000017",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000017-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "3cc2f25f3ebdadf964937d8c6d01a23ce29742301201eac2763309b1771f0e00",
+      "bytes": 2944,
+      "github_blob_sha": "14e829923840e3962a7071a902036f87b7d7af86",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "2cda8e5b9014a97ce1775a0978cdfc9455df1ef2",
+          "author_date": "2026-10-28T20:22:44Z",
+          "committer_date": "2026-10-28T20:22:44Z",
+          "subject": "docs: BCILock enterprise Linux gatekeeper overview"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+          "author_date": "2026-10-28T20:13:29Z",
+          "committer_date": "2026-10-28T20:13:29Z",
+          "subject": "chore: organize BCILock repository and add static validation"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 18,
+            "excerpt": "| 2 | 2026-10-28 20:13:29 UTC | [`05ea8396a30`](https://github.com/BeaconComputingInitiative/BCILock/commit/05ea8396a30870829e7cf9f676b06f412fa8c811) | chore: organize BCILock repository and add static validation | [success](https://github.com/BeaconComputingInitiative/BCILock/actions/runs/40762269682) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 19,
+            "excerpt": "| 3 | 2026-10-28 20:22:44 UTC | [`2cda8e5b901`](https://github.com/BeaconComputingInitiative/BCILock/commit/2cda8e5b9014a97ce1775a0978cdfc9455df1ef2) | docs: BCILock enterprise Linux gatekeeper overview | [success](https://github.com/BeaconComputingInitiative/BCILock/actions/runs/40763040638) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+            "log_timestamp": "2026-10-28T20:13:29Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "2cda8e5b9014a97ce1775a0978cdfc9455df1ef2",
+            "log_timestamp": "2026-10-28T20:22:44Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/VERSION_MATRIX.md",
+      "project_number": "P0006",
+      "document_number": "D000018",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000018-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "29cc2d60111903aad8f7a78330a05707285ae5052ae797454138857bfb14ac81",
+      "bytes": 1697,
+      "github_blob_sha": "96f7846aaa2d709f0f8eec43a9167098881a5bf8",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+          "author_date": "2026-10-28T20:13:29Z",
+          "committer_date": "2026-10-28T20:13:29Z",
+          "subject": "chore: organize BCILock repository and add static validation"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+          "author_date": "2026-10-28T20:13:29Z",
+          "committer_date": "2026-10-28T20:13:29Z",
+          "subject": "chore: organize BCILock repository and add static validation"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 18,
+            "excerpt": "| 2 | 2026-10-28 20:13:29 UTC | [`05ea8396a30`](https://github.com/BeaconComputingInitiative/BCILock/commit/05ea8396a30870829e7cf9f676b06f412fa8c811) | chore: organize BCILock repository and add static validation | [success](https://github.com/BeaconComputingInitiative/BCILock/actions/runs/40762269682) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+            "log_timestamp": "2026-10-28T20:13:29Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "linux/README.md",
+      "project_number": "P0006",
+      "document_number": "D000019",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000019-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "086623fc0fbd31d70fd224aae4c93e12127fcfd18efdc2f89b22452891b8b8df",
+      "bytes": 1056,
+      "github_blob_sha": "6c0bbf849f65d846b5f7400238b96b41df80f357",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+          "author_date": "2026-10-28T20:13:29Z",
+          "committer_date": "2026-10-28T20:13:29Z",
+          "subject": "chore: organize BCILock repository and add static validation"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+          "author_date": "2026-10-28T20:13:29Z",
+          "committer_date": "2026-10-28T20:13:29Z",
+          "subject": "chore: organize BCILock repository and add static validation"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 18,
+            "excerpt": "| 2 | 2026-10-28 20:13:29 UTC | [`05ea8396a30`](https://github.com/BeaconComputingInitiative/BCILock/commit/05ea8396a30870829e7cf9f676b06f412fa8c811) | chore: organize BCILock repository and add static validation | [success](https://github.com/BeaconComputingInitiative/BCILock/actions/runs/40762269682) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "05ea8396a30870829e7cf9f676b06f412fa8c811",
+            "log_timestamp": "2026-10-28T20:13:29Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "telemetry/BCILock-Tailscale-Telemetry-v0.1/README.md",
+      "project_number": "P0006",
+      "document_number": "D000020",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000020-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "717e032ffafa58be338be3d340000ec952c963e9a40f4c48ac6cf678ac2a1da8",
+      "bytes": 3080,
+      "github_blob_sha": "654ced45c46c3ef4b914d2aa3068d7eeb4d78e2a",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+          "author_date": "2026-10-28T20:07:03Z",
+          "committer_date": "2026-10-28T20:07:03Z",
+          "subject": "Initial BCILock repository \u2014 Linux and Android integration"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+          "author_date": "2026-10-28T20:07:03Z",
+          "committer_date": "2026-10-28T20:07:03Z",
+          "subject": "Initial BCILock repository \u2014 Linux and Android integration"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 17,
+            "excerpt": "| 1 | 2026-10-28 20:07:03 UTC | [`1764dccd0b7`](https://github.com/BeaconComputingInitiative/BCILock/commit/1764dccd0b7b80b7c2f8418c04bf4ca28a02963d) | Initial BCILock repository \u2014 Linux and Android integration | no workflow evidence |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+            "log_timestamp": "2026-10-28T20:07:03Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "v14-verification.txt",
+      "project_number": "P0006",
+      "document_number": "D000021",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0006-D000021-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "98a21d6fbc55d33a93217f064c9639f9e184a7cf922b52550ecf0dbe216b0658",
+      "bytes": 22142,
+      "github_blob_sha": "a2f88d621905dded578fb3e785e877d78344fa63",
+      "source_snapshot_commit": "ecf96a4bb40bd0a4212c5441c1fec1deaeaab076",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 4,
+          "text": "Date: 2026-10-26T09:42:52-07:00"
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+          "author_date": "2026-10-28T20:07:03Z",
+          "committer_date": "2026-10-28T20:07:03Z",
+          "subject": "Initial BCILock repository \u2014 Linux and Android integration"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+          "author_date": "2026-10-28T20:07:03Z",
+          "committer_date": "2026-10-28T20:07:03Z",
+          "subject": "Initial BCILock repository \u2014 Linux and Android integration"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "ce557a98bb357b2c8151e037be5f5cee8242c50eeb9d451392c15f30fbfddd10",
+            "log_kind": "developer_log",
+            "line": 17,
+            "excerpt": "| 1 | 2026-10-28 20:07:03 UTC | [`1764dccd0b7`](https://github.com/BeaconComputingInitiative/BCILock/commit/1764dccd0b7b80b7c2f8418c04bf4ca28a02963d) | Initial BCILock repository \u2014 Linux and Android integration | no workflow evidence |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "1764dccd0b7b80b7c2f8418c04bf4ca28a02963d",
+            "log_timestamp": "2026-10-28T20:07:03Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    }
+  ]
+}
